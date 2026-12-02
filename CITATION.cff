@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the HAL preprint hal-05874352."
+message: "If you use this work, please cite the Zenodo record doi:10.5281/zenodo.24687790 (original preprint record: HAL hal-05874352)."
 title: "Sharp thresholds and propagation for fractional bistable equations"
 type: article
 authors:
@@ -8,7 +8,8 @@ authors:
     affiliation: "School of Mathematics and Statistics, Henan University, Kaifeng, China"
 year: 2026
 date-released: "2026-11-20"
-url: "https://hal.science/hal-05874352"
+doi: 10.5281/zenodo.24687790
+url: "https://doi.org/10.5281/zenodo.24687790"
 repository-code: "https://github.com/xiyangzhuge/fractional-bistable-equations"
 license: CC-BY-4.0
 abstract: "Extinction and propagation for a fractional bistable equation: a unique critical radius for initial values a1_{B_R}, the omega-limit set at the critical radius, and the spreading speed of a decreasing planar front."
@@ -26,4 +27,5 @@ preferred-citation:
     - family-names: Hu
       given-names: Yuanyang
   year: 2026
-  url: "https://hal.science/hal-05874352"
+  doi: 10.5281/zenodo.24687790
+  url: "https://doi.org/10.5281/zenodo.24687790"

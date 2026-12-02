@@ -2,25 +2,29 @@
 
 **Author:** Yuanyang Hu — School of Mathematics and Statistics, Henan University, 475004 Kaifeng, China
 **Preprint:** submitted 20 November 2026 · HAL Id `hal-05874352` · <https://hal.science/hal-05874352>
+**DOI / index record:** [10.5281/zenodo.24687790](https://doi.org/10.5281/zenodo.24687790)
 **License:** Creative Commons CC BY 4.0 (see the cover page of the PDF)
 
-This repository mirrors the open-access HAL preprint [`fractional-bistable-hal.pdf`](fractional-bistable-hal.pdf) (74 pages) so that it is easy to find, link and cite. The authoritative record is the HAL deposit; please cite the HAL record (or the published version, once available).
+This repository mirrors the open-access HAL preprint [`fractional-bistable-hal.pdf`](fractional-bistable-hal.pdf) (74 pages) so that it is easy to find, link and cite. The versioned, citable record is the Zenodo deposit identified by the DOI above; the HAL deposit is the original preprint record. Please cite the DOI (or the published version, once available).
 
 ## How to cite
 
-GitHub renders a **"Cite this repository"** button from [`CITATION.cff`](CITATION.cff), which provides APA and BibTeX entries. BibTeX:
+GitHub renders a **"Cite this repository"** button from [`CITATION.cff`](CITATION.cff), which provides APA and BibTeX entries including the DOI. BibTeX:
 
 ```bibtex
 @article{Hu2026FractionalBistable,
   author  = {Hu, Yuanyang},
   title   = {Sharp thresholds and propagation for fractional bistable equations},
   year    = {2026},
-  note    = {Preprint, HAL hal-05874352},
-  url     = {https://hal.science/hal-05874352}
+  doi     = {10.5281/zenodo.24687790},
+  url     = {https://doi.org/10.5281/zenodo.24687790},
+  note    = {Preprint; HAL hal-05874352}
 }
 ```
 
 HAL's suggested citation: Yuanyang Hu. *Sharp thresholds and propagation for fractional bistable equations*. 2026. hal-05874352.
+
+Zenodo index record: <https://doi.org/10.5281/zenodo.24687790>
 
 ## Abstract
 
@@ -35,9 +39,12 @@ Fractional Laplacian; bistable equation; sharp threshold; extinction; spreading 
 ## Files
 
 - `fractional-bistable-hal.pdf` — the HAL preprint (CC BY 4.0).
-- `CITATION.cff` — machine-readable citation metadata.
+- `CITATION.cff` — machine-readable citation metadata (DOI + HAL record).
 - `README.md` — this file.
 
-## Note on DOIs
+## Permanent links
 
-This repository does not mint a DOI. For a DOI-backed, versioned citation, archive a GitHub release with Zenodo and link it to the HAL record.
+- DOI (Zenodo, recommended for citation and indexing): <https://doi.org/10.5281/zenodo.24687790>
+- Original preprint record (HAL): <https://hal.science/hal-05874352>
+
+GitHub itself does not mint DOIs; the DOI above belongs to the separately deposited Zenodo record, while HAL hal-05874352 remains the original preprint deposit.
