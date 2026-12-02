@@ -39,6 +39,7 @@ Fractional Laplacian; bistable equation; sharp threshold; extinction; spreading 
 ## Files
 
 - `fractional-bistable-hal.pdf` — the HAL preprint (CC BY 4.0).
+- `fractional-bistable-notation.tex` — LaTeX source of the paper (self-contained, no external figures or bibliography files).
 - `CITATION.cff` — machine-readable citation metadata (DOI + HAL record).
 - `README.md` — this file.
 
