@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the HAL preprint hal-05874352."
+title: "Sharp thresholds and propagation for fractional bistable equations"
+type: article
+authors:
+  - family-names: Hu
+    given-names: Yuanyang
+    affiliation: "School of Mathematics and Statistics, Henan University, Kaifeng, China"
+year: 2026
+date-released: "2026-11-20"
+url: "https://hal.science/hal-05874352"
+repository-code: "https://github.com/xiyangzhuge/fractional-bistable-equations"
+license: CC-BY-4.0
+abstract: "Extinction and propagation for a fractional bistable equation: a unique critical radius for initial values a1_{B_R}, the omega-limit set at the critical radius, and the spreading speed of a decreasing planar front."
+keywords:
+  - "fractional Laplacian"
+  - "bistable equation"
+  - "sharp threshold"
+  - extinction
+  - "spreading speed"
+  - "stationary solutions"
+preferred-citation:
+  type: article
+  title: "Sharp thresholds and propagation for fractional bistable equations"
+  authors:
+    - family-names: Hu
+      given-names: Yuanyang
+  year: 2026
+  url: "https://hal.science/hal-05874352"
